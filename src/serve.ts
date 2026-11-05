@@ -146,7 +146,10 @@ follows_total ${db.prepare("SELECT COUNT(*) FROM follows").value<number[]>()?.[0
 # TYPE posts_total gauge
 posts_total ${db.prepare("SELECT COUNT(*) FROM posts").value<number[]>()?.[0]}
 # TYPE users_total gauge
-users_total ${db.prepare("SELECT COUNT(DISTINCT follower) FROM follows").value<number[]>()?.[0]}`, { headers: { "content-type": "text/plain" } });
+users_total ${db.prepare("SELECT COUNT(DISTINCT follower) FROM follows").value<number[]>()?.[0]}
+# TYPE firehose_commited_cursor gauge
+firehose_commited_cursor ${db.prepare("SELECT v FROM config WHERE k='cursor'").value<number[]>()?.[0]}
+`, { headers: { "content-type": "text/plain" } });
             case "/.well-known/atproto-did":
                 return new Response(config.mainDid, { headers: { "content-type": "text/plain" } });
             case "/.well-known/did.json":

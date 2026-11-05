@@ -11,9 +11,9 @@
     "jsr:@std/path@1.0": "1.0.9",
     "jsr:@std/path@^1.1.4": "1.1.4",
     "npm:@atcute/atproto@^4.0.4": "4.0.4_@atcute+lexicons@2.1.1",
-    "npm:@atcute/bluesky@^4.0.24": "4.0.24_@atcute+lexicons@2.1.1",
+    "npm:@atcute/bluesky@^4.0.26": "4.0.26_@atcute+lexicons@2.1.1",
     "npm:@atcute/identity-resolver@^2.0.3": "2.0.3_@atcute+identity@2.0.2_@atcute+lexicons@2.1.1",
-    "npm:@atcute/jetstream@^2.2.0": "2.2.0_@atcute+lexicons@2.1.1_@atcute+cid@2.5.0",
+    "npm:@atcute/jetstream@^2.2.1": "2.2.1_@atcute+lexicons@2.1.1_@atcute+cid@2.5.0",
     "npm:@atcute/lexicons@^2.1.1": "2.1.1",
     "npm:@atcute/xrpc-server@^2.1.0": "2.1.0_@atcute+lexicons@2.1.1_@atcute+cid@2.5.0"
   },
@@ -67,8 +67,8 @@
         "@atcute/lexicons"
       ]
     },
-    "@atcute/bluesky@4.0.24_@atcute+lexicons@2.1.1": {
-      "integrity": "sha512-MdtvtvTx4BKj74i/9jRmWpNz9n3Rst87OkSTKPstbjm/Oj5Bnbc0bRqBRSn/v4KE1UOdHwlRkzQe+KND9z+S2w==",
+    "@atcute/bluesky@4.0.26_@atcute+lexicons@2.1.1": {
+      "integrity": "sha512-/IqZX1IX0VpVyulA9ELeQjUW9UcI6ydc+XoJPsIE8bzWtQGEceVvdxO8TRdrl+OuuPppnNrsaNwd/rFlVI8V8g==",
       "dependencies": [
         "@atcute/atproto",
         "@atcute/lexicons"
@@ -124,8 +124,8 @@
         "valibot"
       ]
     },
-    "@atcute/jetstream@2.2.0_@atcute+lexicons@2.1.1_@atcute+cid@2.5.0": {
-      "integrity": "sha512-2Aux4AxUj+mRLNyI1L7kycZM/q9UuAF4pGcyuWVfGLrK95OgAe4BSyCn33HbuKidBYZPwQjDn+j6B8fz5cOUYg==",
+    "@atcute/jetstream@2.2.1_@atcute+lexicons@2.1.1_@atcute+cid@2.5.0": {
+      "integrity": "sha512-QjgJSsqt0fVCuHxC0lAD/2mRYuw9Lb4HXKq9Y7FmseAkUBniZe/YJVCKKrUx4RDrLVoBdiyLfeoqneiY/OKERA==",
       "dependencies": [
         "@atcute/atproto",
         "@atcute/firehose",
@@ -229,9 +229,9 @@
     "dependencies": [
       "jsr:@db/sqlite@0.13",
       "npm:@atcute/atproto@^4.0.4",
-      "npm:@atcute/bluesky@^4.0.24",
+      "npm:@atcute/bluesky@^4.0.26",
       "npm:@atcute/identity-resolver@^2.0.3",
-      "npm:@atcute/jetstream@^2.2.0",
+      "npm:@atcute/jetstream@^2.2.1",
       "npm:@atcute/lexicons@^2.1.1",
       "npm:@atcute/xrpc-server@^2.1.0"
     ]
