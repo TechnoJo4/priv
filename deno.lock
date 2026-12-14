@@ -10,12 +10,12 @@
     "jsr:@std/path@1": "1.0.9",
     "jsr:@std/path@1.0": "1.0.9",
     "jsr:@std/path@^1.1.4": "1.1.4",
-    "npm:@atcute/atproto@^4.0.4": "4.0.4_@atcute+lexicons@2.1.1",
-    "npm:@atcute/bluesky@^4.0.26": "4.0.26_@atcute+lexicons@2.1.1",
-    "npm:@atcute/identity-resolver@^2.0.3": "2.0.3_@atcute+identity@2.0.2_@atcute+lexicons@2.1.1",
-    "npm:@atcute/jetstream@^2.2.1": "2.2.1_@atcute+lexicons@2.1.1_@atcute+cid@2.5.0",
-    "npm:@atcute/lexicons@^2.1.1": "2.1.1",
-    "npm:@atcute/xrpc-server@^2.1.0": "2.1.0_@atcute+lexicons@2.1.1_@atcute+cid@2.5.0"
+    "npm:@atcute/atproto@5": "5.0.0_@atcute+lexicons@3.0.0",
+    "npm:@atcute/bluesky@^5.0.1": "5.0.1_@atcute+lexicons@3.0.0",
+    "npm:@atcute/identity-resolver@3": "3.0.0_@atcute+identity@3.0.0_@atcute+lexicons@3.0.0",
+    "npm:@atcute/jetstream@3": "3.0.0_@atcute+lexicons@3.0.0_@atcute+cid@2.5.0",
+    "npm:@atcute/lexicons@3": "3.0.0",
+    "npm:@atcute/xrpc-server@3": "3.0.0_@atcute+lexicons@3.0.0_@atcute+cid@2.5.0"
   },
   "jsr": {
     "@db/sqlite@0.13.0": {
@@ -61,14 +61,14 @@
     }
   },
   "npm": {
-    "@atcute/atproto@4.0.4_@atcute+lexicons@2.1.1": {
-      "integrity": "sha512-aEp5wQVPVbZcFJUwoi54tyT+ehRI/xtPe9T0zIvcryHAVXF/zxHtNboM+htbZLOAGsDFsqzgCyxph0Bafw7L8w==",
+    "@atcute/atproto@5.0.0_@atcute+lexicons@3.0.0": {
+      "integrity": "sha512-uyn9jb9qRyY2RngXzedkmmlQ7nf86kljVxPffarOoCBKbt2qosoUdDZrhNIjA0BTdlTFcAhD94kiP04bL29ALw==",
       "dependencies": [
         "@atcute/lexicons"
       ]
     },
-    "@atcute/bluesky@4.0.26_@atcute+lexicons@2.1.1": {
-      "integrity": "sha512-/IqZX1IX0VpVyulA9ELeQjUW9UcI6ydc+XoJPsIE8bzWtQGEceVvdxO8TRdrl+OuuPppnNrsaNwd/rFlVI8V8g==",
+    "@atcute/bluesky@5.0.1_@atcute+lexicons@3.0.0": {
+      "integrity": "sha512-3vhzvGGDIsXYU8hZYwM19CQlN43P4Mal0cTsr4clPeRFjXOZi5STkPYA8lf6HRz4i+n/wWeRnIsann7QhHSdGg==",
       "dependencies": [
         "@atcute/atproto",
         "@atcute/lexicons"
@@ -89,16 +89,16 @@
         "@atcute/uint8array"
       ]
     },
-    "@atcute/crypto@2.4.4": {
-      "integrity": "sha512-Yc7lXz4ndDjbs+/WrKeGS+sVEr+sx8xi5zSVInKNl0FAEY6KbvcT+bjaU9A3erUVviFp9yEcu/1aSg/f+GPpBg==",
+    "@atcute/crypto@3.0.0": {
+      "integrity": "sha512-+IwNWQsnyxOXQZZ6KiY9W3JaGF9OaO8HxUbzSt7sadzQlQZudLL9SLpTNGzfOWpFeJPKgtgHyHYfF9CSgF0UOQ==",
       "dependencies": [
         "@atcute/multibase",
         "@atcute/uint8array",
         "@noble/secp256k1"
       ]
     },
-    "@atcute/firehose@1.2.0_@atcute+lexicons@2.1.1_@atcute+cid@2.5.0": {
-      "integrity": "sha512-u6Oh137haGOzWNFbJzakUjjDOHvVNORY5r5H4v9OfHqVzFOYwSDptMYsD2TlRf4BbdtmHfjCb7pL1/D0eMfh6Q==",
+    "@atcute/firehose@2.0.0_@atcute+lexicons@3.0.0_@atcute+cid@2.5.0": {
+      "integrity": "sha512-W3oKZfD7vk5W0iiU13NtjvpoLcOQG8rQhhWgF2vya68Kvsdp7kyBhTYZja5dY0yJiBtDc/7EDHuzNoQugUtTcA==",
       "dependencies": [
         "@atcute/cbor",
         "@atcute/lexicons",
@@ -108,8 +108,8 @@
         "partysocket"
       ]
     },
-    "@atcute/identity-resolver@2.0.3_@atcute+identity@2.0.2_@atcute+lexicons@2.1.1": {
-      "integrity": "sha512-yiVeMExbZvPbnFSfJCSnseb4V/N7/mYANMBLQAnkfGLXzUKZ+8dqhXroMAMl3jj07lyfSXiN1nI2rAfLijhCPQ==",
+    "@atcute/identity-resolver@3.0.0_@atcute+identity@3.0.0_@atcute+lexicons@3.0.0": {
+      "integrity": "sha512-VwgR9jM4zdyHw6vM40AuK6ibEZ/DYrSo3JdO3/APzT3YAIkKsIs7ObUimv11sOcwYsq91gbWA2tgCdXqy9NXjg==",
       "dependencies": [
         "@atcute/identity",
         "@atcute/lexicons",
@@ -117,15 +117,15 @@
         "valibot"
       ]
     },
-    "@atcute/identity@2.0.2_@atcute+lexicons@2.1.1": {
-      "integrity": "sha512-amr/EQceqVtBVmjBK4uUF7nKKYuRttadigpvOcAn4dnO6SNSwSjQi8KDH9LnukEotPsSP4UDsQvNfHWEoUcslw==",
+    "@atcute/identity@3.0.0_@atcute+lexicons@3.0.0": {
+      "integrity": "sha512-WXWtjQxfPh3q3SMqKAvAPw5+fQjSjOB0VmuebPB+WC17YZ0oym1H+gFjpT2RS4xgEnPkKQwkylRdwxNaJuVEeQ==",
       "dependencies": [
         "@atcute/lexicons",
         "valibot"
       ]
     },
-    "@atcute/jetstream@2.2.1_@atcute+lexicons@2.1.1_@atcute+cid@2.5.0": {
-      "integrity": "sha512-QjgJSsqt0fVCuHxC0lAD/2mRYuw9Lb4HXKq9Y7FmseAkUBniZe/YJVCKKrUx4RDrLVoBdiyLfeoqneiY/OKERA==",
+    "@atcute/jetstream@3.0.0_@atcute+lexicons@3.0.0_@atcute+cid@2.5.0": {
+      "integrity": "sha512-zjj2AtaNFG3R/s+T863z1I2dia04k9wpiSoqE1kqbDyPmCUtOD8BUBgVtVscw9xndiLMaTcO0iv5+t+wPnV6pA==",
       "dependencies": [
         "@atcute/atproto",
         "@atcute/firehose",
@@ -136,8 +136,8 @@
         "valibot"
       ]
     },
-    "@atcute/lexicons@2.1.1": {
-      "integrity": "sha512-kHyqUW8g/Fq9LTctGh0TVBx0AmtecV6VSrRprrSbqKqHe9q8C6y+YPL3EMNq2l93XA1iDHkkvYwLdTcKL/lNbA==",
+    "@atcute/lexicons@3.0.0": {
+      "integrity": "sha512-WhxLz99CiUcVJ+g8ZuJdn1V9Ji7pJE2PKMnP/bUbAjw9huwLcG8B44FRNj+dlY0LhN7J0H0fusUIYq7pX+iX1g==",
       "dependencies": [
         "@atcute/uint8array",
         "@atcute/util-text",
@@ -152,8 +152,8 @@
         "@atcute/uint8array"
       ]
     },
-    "@atcute/uint8array@1.2.0": {
-      "integrity": "sha512-KoBGTbV4lS8zXNu91osM3FecrH3NUnxNPsBAkaNtn6uf/p240245qoLn7keFpRM0npX522X8R+XBBb2rvtE7Rg=="
+    "@atcute/uint8array@1.2.1": {
+      "integrity": "sha512-qsDY5lKIutT5FJeVOD3Au0OxqRJjEd5UKm4z7zM0kMQFX4vMKfBIEmBMDAEUpwZXlpxkvGhVZ1PEu67BG9o8cw=="
     },
     "@atcute/util-fetch@2.1.0": {
       "integrity": "sha512-zn1+4iHoIo7E5XLSCBkPYUd0IwE/tgdLdbqqLrxZrC3e9lB8vpA+v3TryivD+cB6mO4kSJXjCQoaAs0/cbwtyA==",
@@ -167,8 +167,8 @@
         "unicode-segmenter"
       ]
     },
-    "@atcute/xrpc-server@2.1.0_@atcute+lexicons@2.1.1_@atcute+cid@2.5.0": {
-      "integrity": "sha512-8uVAeioqDm7wO0TOgmZNPTHT5xfBhIsKbpwBBwPpW6HpZoni+TpvoBm4ZZDf3cin+CdHJU4VNhMxEFowHk3mcA==",
+    "@atcute/xrpc-server@3.0.0_@atcute+lexicons@3.0.0_@atcute+cid@2.5.0": {
+      "integrity": "sha512-3oH1M5ZtrWoO2XZq2aRd1lVcF3JmYlmEzU2TLbUaa+4wOXgO5rsbTZoewOb2YykN6c39mIo6JqQxYcmzTbF+cg==",
       "dependencies": [
         "@atcute/cbor",
         "@atcute/crypto",
@@ -193,8 +193,8 @@
     "@mary-ext/simple-event-emitter@1.1.0": {
       "integrity": "sha512-Tx5raGtZ0n3f42+04rDt0G6n008g5FwxPQIkZcsMSkKB2dNTQnRkvk/iaa59khud71Ckiz1pH9HPetGO7w/Xaw=="
     },
-    "@noble/secp256k1@3.2.0": {
-      "integrity": "sha512-Z3ZAWOTxJ0EuTuZTi7Y69iK7GgrLHh8sgm45lVDhg/b3Nk1TpAiKhick2KkZisHuupeepSkyIydN/J459SdX1w=="
+    "@noble/secp256k1@3.3.0": {
+      "integrity": "sha512-CK4x4wbZ69I1EoRMb4gtKlRXUwcRliCyuXfdwv93zcj8a9Ghn0JO+Ro8DB8GF+b4wh8wQE7rD6/BMqSxg15VWQ=="
     },
     "@oomfware/eval@0.1.0": {
       "integrity": "sha512-EIkukTd3zDQEHUjcfFRDq79Jgm4OEyUrEUvp/SwgjfoH2POaE5cvaswIonFwdt8fSzJF5xtAdgcgIoKD8sPpjg=="
@@ -221,19 +221,19 @@
     "unicode-segmenter@0.17.3": {
       "integrity": "sha512-hKZwqBjJDmqNrq1+LjDxck1qLzJFcLLJM2Xq92ORRHOuau6GSHeELmn+uyk6zNH1CK9mogrUJGP9WJCJUQXMAw=="
     },
-    "valibot@1.5.0": {
-      "integrity": "sha512-nil6AkP2TChWL43Z5uJ6GTxX01CUA+g8LWUM+N/rB9NBbkUMaUsi9PUNzlUPgoKASgmx9f7eGOYpJ04/fSa6FQ=="
+    "valibot@1.6.0": {
+      "integrity": "sha512-r8Cpu38zehdfONp8KbtWDDAFR3S3sklmSm0hAn61yC5WUKJvMr4LTds+c3kQqkjw4bKliHlo29doqZk0mbiTXQ=="
     }
   },
   "workspace": {
     "dependencies": [
       "jsr:@db/sqlite@0.13",
-      "npm:@atcute/atproto@^4.0.4",
-      "npm:@atcute/bluesky@^4.0.26",
-      "npm:@atcute/identity-resolver@^2.0.3",
-      "npm:@atcute/jetstream@^2.2.1",
-      "npm:@atcute/lexicons@^2.1.1",
-      "npm:@atcute/xrpc-server@^2.1.0"
+      "npm:@atcute/atproto@5",
+      "npm:@atcute/bluesky@^5.0.1",
+      "npm:@atcute/identity-resolver@3",
+      "npm:@atcute/jetstream@3",
+      "npm:@atcute/lexicons@3",
+      "npm:@atcute/xrpc-server@3"
     ]
   }
 }

@@ -1,11 +1,11 @@
 {
   "imports": {
-    "@atcute/atproto": "npm:@atcute/atproto@^4.0.4",
-    "@atcute/bluesky": "npm:@atcute/bluesky@^4.0.26",
-    "@atcute/identity-resolver": "npm:@atcute/identity-resolver@^2.0.3",
-    "@atcute/jetstream": "npm:@atcute/jetstream@^2.2.1",
-    "@atcute/lexicons": "npm:@atcute/lexicons@^2.1.1",
-    "@atcute/xrpc-server": "npm:@atcute/xrpc-server@^2.1.0",
+    "@atcute/atproto": "npm:@atcute/atproto@^5.0.0",
+    "@atcute/bluesky": "npm:@atcute/bluesky@^5.0.1",
+    "@atcute/identity-resolver": "npm:@atcute/identity-resolver@^3.0.0",
+    "@atcute/jetstream": "npm:@atcute/jetstream@^3.0.0",
+    "@atcute/lexicons": "npm:@atcute/lexicons@^3.0.0",
+    "@atcute/xrpc-server": "npm:@atcute/xrpc-server@^3.0.0",
     "@db/sqlite": "jsr:@db/sqlite@^0.13.0"
   }
 }
