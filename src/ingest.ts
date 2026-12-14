@@ -12,6 +12,7 @@ const subscription = subscribeEvents({
         "app.bsky.feed.post",
         "app.bsky.feed.repost"
     ],
+    kinds: ["commit"],
     cursor: {
 		load() {
 			const cursor = pipe(getConfig(CURSOR_KEY), Number);
